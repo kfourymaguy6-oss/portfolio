@@ -1,1 +1,270 @@
-My portfolio website
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Maguy Kfoury | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+section h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #1f3c88;
+  margin-top: 8px;
+}
+.experience-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.experience-table th,
+.experience-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.experience-table th {
+  background-color: #1f3c88;
+  color: white;
+}
+
+.experience-table tr:nth-child(even) {
+  background-color: #f2f4f8;
+}
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #eef2f7;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1f3c88, #2f5fd0);
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #1f3c88;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin: 25px 0;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    }
+
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      margin: 20px auto;
+      border: 4px solid #1f3c88;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    ul {
+      line-height: 1.7;
+    }
+
+    .btn {
+      background-color: #1f3c88;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background-color: #16306b;
+    }
+
+    footer {
+      background-color: #1f3c88;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Maguy Kfoury</h1>
+  <p>Student | Tenacious Girl</p>
+  <nav>
+  <a href="index.html">Home</a> |
+  <a href="cv.html">CV</a> |
+  <a href="gallery.html">Gallery</a>
+</nav>
+<hr>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+
+    <img src="profile.jpg" alt="Profile photo of Maguy Kfoury" class="profile-img">
+
+    <p>
+      I am a passionate young woman striving to pave her way through life with purpose and determination.
+      I have always believed that my mission goes beyond titles or limiting mindsets.
+    </p>
+
+    <p>
+      I am a woman of God who seeks to reach her fullest potential and glorify the Lord by using
+      my gifts, talents, and resources wisely.
+    </p>
+
+    <p>
+      A mantra that shapes my way of thinking is:
+      <strong>“Everything happens for me.”</strong><br>
+      Trusting God wholeheartedly, knowing He is the way, the guide, and the destination.
+    </p>
+
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card">
+    <ul>
+<h3>Experience Overview</h3>
+
+<table class="experience-table">
+  <tr>
+    <th>Role</th>
+    <th>Field</th>
+    <th>Duration</th>
+  </tr>
+  <tr>
+    <td>Library Assistant</td>
+    <td>Education</td>
+    <td>3 Months</td>
+  </tr>
+  <tr>
+    <td>Gym Receptionist</td>
+    <td>Customer Service</td>
+    <td>2 Months</td>
+  </tr>
+  <tr>
+    <td>Saleswoman</td>
+    <td>Jewelry Retail</td>
+    <td>Summer Job</td>
+  </tr>
+</table>
+      <li><strong>🗣️ Communication:</strong>  
+        My gap year was life-changing. I worked in a library, tutored children, completed a real estate course,
+        worked as a gym receptionist, collaborated with event planning agencies, and later worked as a saleswoman
+        in a jewelry boutique. These experiences strengthened my communication and negotiation skills.
+      </li>
+
+      <li><strong>🧠 Problem Solving:</strong>  
+        I participated in entrepreneurship programs, social initiatives, and self-development seminars such as
+        the English Access Microscholarship Program, B@OSB entrepreneurship program, real estate courses,
+        and B2B sales training. These experiences shaped me into a problem solver and team-oriented leader.
+      </li>
+
+      <li><strong>Consistency:</strong>  
+        Life tests our limits, and our reactions determine growth. Despite multiple rejections,
+        I remained persistent. I learned valuable lessons and was eventually accepted into two universities in Lebanon,
+        understanding that rejection is often protection and redirection.
+      </li>
+
+      <li><strong>⏳ Patience:</strong>  
+        In a fast-paced world, I believe true richness lies in enjoying the journey.
+        I consider patience one of my developing strengths and continue working on it daily.
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>Social Community Project</h3>
+    <p>
+      In 2023, my team and I worked on an SDG initiative focusing on “Good Health and Well-Being.”
+      We raised awareness about bullying, launched a social media platform, and conducted sessions
+      for children aged 10–12 in schools. This project was a meaningful and impactful experience.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+<h3>Contact Form</h3>
+
+<form>
+  <label>Name:</label><br>
+  <input type="text" placeholder="Your name"><br><br>
+
+  <label>Email:</label><br>
+  <input type="email" placeholder="Your email"><br><br>
+
+  <label>Message:</label><br>
+  <textarea rows="4" placeholder="Your message"></textarea><br><br>
+
+  <button class="btn" type="submit">Send</button>
+</form>
+    <p><strong>Email:</strong> kfourymaguy6@gmail.com</p>
+    <p><strong>Phone:</strong> +961 76 722 603</p>
+
+    <button class="btn" onclick="showMessage()">Say Hello</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Maguy Kfoury</p>
+</footer>
+
+<script>
+  function showMessage() {
+    alert("Thank you for visiting my portfolio!");
+  }
+</script>
+
+</body>
+</html>
